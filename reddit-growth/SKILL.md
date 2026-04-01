@@ -105,6 +105,15 @@ All outputs are saved to `outputs/[product-name]/` directory.
 - Content drafts require human review and adaptation
 - Cannot guarantee upvotes, karma gains, or post visibility
 
+## Data Accuracy Notice
+Subscriber counts, karma thresholds, and posting rules are based on
+knowledge up to the skill's last update — not fetched in real time.
+Always verify current subreddit rules by visiting the subreddit sidebar
+before posting. Rules change frequently and vary by mod team.
+
+For real-time data, consider connecting the Reddit API (requires OAuth
+app registration at reddit.com/prefs/apps).
+
 ## Ethical Guidelines
 
 - No vote manipulation or brigading
