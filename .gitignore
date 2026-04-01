@@ -1,0 +1,7 @@
+outputs/*/
+!outputs/example/
+!outputs/README.md
+__pycache__/
+*.pyc
+.DS_Store
+*.zip

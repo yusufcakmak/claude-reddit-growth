@@ -1,0 +1,62 @@
+---
+description: Generate a comprehensive subreddit audit and growth map for your product
+argument_name: product-name
+---
+
+# Reddit Audit: $ARGUMENTS
+
+You are performing a comprehensive Reddit audit for the product: **$ARGUMENTS**
+
+## Instructions
+
+### Step 1: Gather Product Context
+Check if a product context file exists at `outputs/$ARGUMENTS/product-context.md`. If not, ask the user to briefly describe:
+- What the product does
+- Who it's for (target audience)
+- Product category (SaaS, dev tool, mobile app, etc.)
+- Key differentiators
+
+Save the context to `outputs/$ARGUMENTS/product-context.md` for future use.
+
+### Step 2: Subreddit Discovery
+Find 10-20 relevant subreddits across three tiers:
+
+**Tier 1 — Primary (Direct Match)**
+Subreddits where the target audience actively discusses problems your product solves.
+
+**Tier 2 — Secondary (Adjacent Audience)**
+Subreddits where the audience overlaps but the primary topic is broader.
+
+**Tier 3 — Tertiary (Broad Reach)**
+Large subreddits where relevant discussions occasionally surface.
+
+### Step 3: Analyze Each Subreddit
+For every subreddit, document:
+- Subscriber count and activity level
+- Karma/account age requirements
+- Self-promotion policy (strict / moderate / relaxed)
+- Best content types (questions, guides, discussions, etc.)
+- Content strategy recommendation
+- Opportunity score (1-10)
+
+### Step 4: Create Content Strategy
+For each Tier 1 and Tier 2 subreddit, outline:
+- 2-3 post ideas that would provide genuine value
+- Comment strategy (what types of threads to engage with)
+- Timeline recommendation (when to start posting vs. commenting)
+
+### Step 5: Compile Report
+Create the full audit report with:
+- Executive summary
+- Subreddit map (table format)
+- Detailed analysis per subreddit
+- 30-day karma building roadmap
+- Content calendar suggestions
+
+Save the output to `outputs/$ARGUMENTS/reddit-audit-$ARGUMENTS.md`
+
+## Output Requirements
+- Use markdown tables for the subreddit map
+- Include opportunity scores and effort estimates
+- Add "All content is for manual review and posting only" disclaimer
+- Be honest about subreddits where the product would not be welcome
