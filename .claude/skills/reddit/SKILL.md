@@ -57,6 +57,23 @@ Subreddit: r/[name]
 Goal: [karma building, awareness, feedback, etc.]
 ```
 
+### Language Targeting
+All commands accept an optional `--lang XX` flag (ISO 639-1 code) to target non-English Reddit communities:
+
+```
+/reddit-audit MyApp --lang de     # German-language subreddits
+/reddit-audit MyApp --lang fr     # French-language subreddits
+/reddit-audit MyApp --lang ja     # Japanese-language subreddits
+/reddit-karma aquaristik --lang de
+/reddit-post aquaristik Wasserwerte --lang de
+```
+
+When `--lang` is specified:
+- Subreddit discovery focuses on communities where that language dominates
+- Content drafts are written in that language (not translated from English)
+- Opportunity scores are adjusted for smaller but less competitive non-English communities
+- Output files include the language code: `reddit-audit-MyApp-de.md`
+
 ## Output Formats
 
 All outputs are saved to `outputs/[product-name]/` directory.
@@ -70,9 +87,12 @@ All outputs are saved to `outputs/[product-name]/` directory.
 
 | Command | Description |
 |---------|-------------|
-| `/reddit-audit [product]` | Full subreddit map for your product |
+| `/reddit-audit [product]` | Full subreddit map for your product (English) |
+| `/reddit-audit [product] --lang XX` | Full subreddit map targeting a specific language |
 | `/reddit-karma [subreddit]` | Karma strategy for a specific subreddit |
+| `/reddit-karma [subreddit] --lang XX` | Karma strategy with example content in target language |
 | `/reddit-post [subreddit] [topic]` | Draft posts/comments for review |
+| `/reddit-post [subreddit] [topic] --lang XX` | Draft posts/comments in target language |
 
 ## Best Practices
 

@@ -21,6 +21,12 @@ When given a product description:
 2. Categorize them: primary (direct match), secondary (adjacent audience), tertiary (broad reach)
 3. Rank by opportunity score (relevance × accessibility × audience size)
 
+**Language targeting**: If a target language is specified (e.g. `lang: de`), focus on subreddits where that language dominates. Key things to know:
+- Non-English subreddits are often smaller (5k–50k subscribers) but have tighter communities and much lower content competition — adjust opportunity scores upward accordingly
+- Naming conventions vary: German aquarium = r/aquaristik, French = r/aquariophilie, Dutch = r/aquarium_nl, Spanish = r/acuariofilia, Portuguese = r/aquarismo, Japanese = r/aquarium_jp (verify names before reporting)
+- Country-specific general subs (r/de, r/france, r/italy, r/spain, r/poland etc.) can surface niche content but usually have strict off-topic rules — research before recommending
+- If a language has no dedicated subreddit for a niche, say so clearly and suggest the best English alternative with a note
+
 ### Subreddit Analysis
 For each subreddit, research and document:
 - **Size**: Subscriber count and active user estimates

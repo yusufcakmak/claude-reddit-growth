@@ -7,7 +7,10 @@ argument_name: args
 
 Parse the arguments: `$ARGUMENTS`
 - First word = subreddit name (without r/ prefix)
-- Remaining words = topic or context
+- `--lang XX` = optional target language for the post content (e.g. `--lang de` writes the post in German)
+- Remaining words (excluding `--lang XX`) = topic or context
+
+If `--lang` is specified, all post and comment drafts must be written in that language. Match the tone and vocabulary norms of that language's Reddit community, not a direct translation of English Reddit style.
 
 ## Instructions
 

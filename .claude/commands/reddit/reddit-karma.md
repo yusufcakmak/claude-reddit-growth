@@ -1,11 +1,16 @@
 ---
 description: Generate a karma building strategy for a specific subreddit
-argument_name: subreddit
+argument_name: args
 ---
 
 # Karma Strategy: r/$ARGUMENTS
 
-You are creating a karma building strategy for **r/$ARGUMENTS**.
+Parse the arguments: `$ARGUMENTS`
+- First word = subreddit name (without r/ prefix)
+- `--lang XX` = optional target language (e.g. `--lang de`) — if provided, all example comments must be written in that language
+
+You are creating a karma building strategy for **r/[subreddit from args]**.
+Target language for example content: **[language from --lang, or "English" if not specified]**
 
 ## Instructions
 
